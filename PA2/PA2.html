@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Grid Layout</title>
+    <style>
+    .container {
+        display: grid;
+        grid-template-columns: 100%;
+        gap: 10px;
+        width: 1000px;
+        height: 200px;
+    }
+    .box {
+        background-color: rgb(0, 187, 255);
+        border: 2px solid rgb(0, 26, 255);
+        padding: 25px;
+        text-align: center;
+        font-size: 20px;
+    }
+    @media (min-width:512px) {
+        .container {
+            grid-template-columns: 1fr 1fr;
+        }
+    }
+    @media (min-width:1024px) {
+        .container {
+            grid-template-columns: 1fr 1fr 1fr;
+        }
+    }
+</style>
+</head>
+<body>
+    <h2>Responsive Grid Layout</h2>
+    <div class="container">
+        <div class="box">CARD1</div>
+        <div class="box">CARD2</div>
+        <div class="box">CARD3</div>
+        <div class="box">CARD4</div>
+        <div class="box">CARD5</div>
+        <div class="box">CARD6</div>
+    </div>
+   
+</body>
+</html>
